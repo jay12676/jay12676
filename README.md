@@ -13,7 +13,9 @@ Building production AI systems: causal root-cause analysis, hybrid-retrieval RAG
 </p>
 
 <p align="center">
-<img width="450" src="https://media.tenor.com/2uyENRmiUt0AAAAC/artificial-intelligence.gif"/>
+<img src="https://github.com/jay12676.png?size=400" height="260" alt="Jayant Kothari"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/artificial-intelligence.gif" height="260" alt="AI animation"/>
 </p>
 
 <p align="center">
