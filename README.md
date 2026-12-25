@@ -1,15 +1,15 @@
 <h1 align="center">Hi 👋, I'm Jayant Kothari</h1>
 
 <h3 align="center">
-AI/ML Engineer • Generative AI • NLP
+AI/ML Engineer • Agentic AI • RAG • NLP
 </h3>
 
 <p align="center">
-Building production-ready AI applications, intelligent RAG systems, and scalable backend services.
+Building production AI systems: causal root-cause analysis, hybrid-retrieval RAG, and grounded agentic assistants.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer;Generative+AI+%7C+RAG+%7C+NLP;FastAPI+%7C+LangGraph+%7C+LLMs;Building+Production+AI+Applications;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer;Agentic+AI+%7C+RAG+%7C+NLP;Causal+Root-Cause+Analysis+(LPCMCI);FastAPI+%7C+LangGraph+%7C+LLMs;Building+Production+AI+Applications"/>
 </p>
 
 <p align="center">
@@ -45,21 +45,18 @@ Name: Jayant Kothari
 
 Education:
   B.Tech Computer Science & Engineering
-  IIIT Kota (2023-2027)
+  IIIT Kota (2023-2027) | GPA 8.15/10
 
 Current Focus:
-  - Generative AI
-  - Large Language Models
+  - Agentic AI & Multi-Agent Systems
   - Retrieval-Augmented Generation
-  - NLP
-  - FastAPI Backend
-  - AI Research
+  - Large Language Models
+  - Causal Inference on Time Series
+  - FastAPI Backends
 
 Experience:
-  Machine Learning Intern @ Gyanama
-
-Publication:
-  Accepted at CHANDICON 2026
+  - AI Intern @ Galaxy Office Automation (Jul–Dec 2026)
+  - AI Engineer Intern @ Ascend HSI (Apr–Jul 2026)
 ```
 
 ---
@@ -67,17 +64,17 @@ Publication:
 # 🚀 What I Build
 
 ```text
-🤖 LLM Applications
+🤖 Agentic AI Assistants & Multi-Agent Text-to-SQL
 
-📚 Multi-Agent RAG Systems
+📚 Hybrid-Retrieval RAG Systems with Citations
 
-🧠 NLP Applications
+🔍 Causal Root-Cause Analysis for Security Alerts
 
-⚡ FastAPI Backend APIs
+🎥 Multimodal Video Assistants (Speech + Vision + LLM)
 
-📊 ML Prediction Systems
+⚡ FastAPI Backends with Background Workers
 
-🐳 Dockerized AI Deployments
+🐳 Dockerized AI Deployments on the Cloud
 ```
 
 ---
@@ -85,77 +82,71 @@ Publication:
 # ⚒️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,fastapi,postgres,redis,docker,git,github,linux&perline=5"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,fastapi,pytorch,postgres,redis,sqlite,docker,githubactions,linux&perline=5"/>
 </p>
 
 ### AI / ML
 
 ```
-LangChain
-LangGraph
-PyTorch
-Scikit-Learn
-Transformers
-Sentence Transformers
-FAISS
-BM25
-Hugging Face
-XGBoost
-Deep Learning
-RAG
-Prompt Engineering
+LangChain        LangGraph        Hugging Face     PyTorch
+FAISS            BM25             Cross-Encoders   ONNX (fastembed)
+RAG              RAGAS            Text-to-SQL      Multi-Agent Systems
+LPCMCI           Time Series      Scikit-learn     Deep Learning
+Groq             Gemini           Deepgram         Langfuse
+```
+
+### Backend & DevOps
+
+```
+FastAPI   Celery   Redis   SSE   PostgreSQL   SQLite   SQLAlchemy
+Docker    GitHub Actions   Git   Linux   Streamlit
 ```
 
 ---
 
 # 💼 Experience
 
-### Machine Learning Intern — Gyanama
+### AI Intern — Galaxy Office Automation Pvt. Ltd. (Mumbai · Jul–Dec 2026)
 
-- Built an end-to-end analytics platform using XGBoost
-- Achieved **87% Accuracy** and **0.91 ROC-AUC**
-- Developed FastAPI microservices
-- Reduced report generation time from **3 days → 4 hours**
+- Built causal root-cause graphs for security alerts using **LPCMCI** on alert and network-traffic time series, with MITRE ATT&CK-based candidate selection
+- **~90% of alerts** get a statistical root cause **within 3 min**; stored graphs open in **~1 ms**
+- Engineered an **agentic AI assistant** (guard → router → grounded tools) that cut chat open time from **over a minute to instant**
+- Built a **multi-agent text-to-SQL** pipeline with error-driven self-correction
+- Shipped to live production via shadow testing, feature flags and regression tests
+
+### AI Engineer Intern — Ascend HSI (Remote · Apr–Jul 2026)
+
+- Built the backend of **Setu**, an attorney & client management platform with a custom scheduling module
+- Integrated LLM features and AI agents into internal SaaS pipelines (case management, CRM, media placement)
+- Developed a content management & blogging platform and redesigned Setu's UI
 
 ---
 
 # 🚀 Featured Projects
 
-⭐ **DocuMind**
+⭐ **[DocuMind — Multi-PDF RAG System](https://github.com/jay12676/MULTIPLE-PDF-RAG-FINAL)** · [Live Demo](https://multiplepdf.jayants.tech/)
 
-- Multi-PDF RAG System
-- LangGraph + FastAPI + Celery
-- Hybrid Retrieval (FAISS + BM25)
-- Redis Caching
-- Docker Deployment
-
----
-
-⭐ **Credit Card Fraud Detection**
-
-- XGBoost + Deep Autoencoder
-- SHAP Explainability
-- Gemini-powered AI explanations
-- Docker + FastAPI
+- Cited Q&A over PDF/Office files: hybrid retrieval (FAISS + BM25 + RRF) with cross-encoder re-ranking
+- LangGraph pipeline streaming answers over SSE; Celery background indexing
+- Indexing of a 487-page book: **458s → 147s**; ONNX embeddings for **~10× less memory** (runs on a 2 GB VPS)
+- Contradiction detection, RAGAS + hit@k/MRR evaluation, **560+ tests** in GitHub Actions CI
 
 ---
 
-⭐ **YouTube Smart Chatbot**
+⭐ **[YouTube Smart Chatbot](https://github.com/jay12676/You-Tube-Chatbot-FInal)** · [Live Demo](https://youtube.jayants.tech)
 
-- Multilingual RAG
-- Deepgram
-- Groq Llama 3.3 70B
-- Timestamp-aware Answers
+- Multilingual assistant: YouTube captions + Deepgram Nova-3 fallback + Gemini vision timeline
+- Grounded chat (Groq gpt-oss-120b) with clickable timestamp citations and a fact-check pass
+- Langfuse-traced eval: **12/15 → 15/15** correct
+- PDF study-pack export **3 min → 25s**; SQLite cache cuts repeat loads **~15s → under 1s**; **211 tests**
 
 ---
 
 # 🏆 Highlights
 
-🏅 Machine Learning Intern @ Gyanama
+🏅 AI Intern @ Galaxy Office Automation · AI Engineer Intern @ Ascend HSI
 
-📄 Research Paper Accepted at CHANDICON 2026
-
-💻 700+ Problems Solved on LeetCode
+💻 950+ Problems Solved on LeetCode
 
 ⭐ CodeChef 3★
 
